@@ -1,0 +1,110 @@
+/* Fondo principal, gradiente y responsivo */
+.bv-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #2563eb 0%, #1e40af 60%, #312e81 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 16px;
+}
+
+/* Card central, glassmorphism y responsivo */
+.bv-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(31,38,135,0.18);
+  border: 1px solid rgba(255,255,255,0.18);
+  padding: 32px 20px;
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.bv-title {
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+}
+
+.bv-logo {
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: center;
+}
+.bv-img {
+  width: 90px;
+  height: 90px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.3);
+  object-fit: contain;
+  box-shadow: 0 2px 8px rgba(31,38,135,0.10);
+}
+
+.bv-btn {
+  width: 100%;
+  background: #fff;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 14px 0;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(31,38,135,0.10);
+  border: none;
+  margin-top: 8px;
+  margin-bottom: 12px;
+  transition: background 0.2s, transform 0.2s;
+}
+.bv-btn:hover {
+  background: #e0e7ff;
+  transform: scale(1.04);
+}
+.bv-btn:active {
+  transform: scale(0.98);
+}
+
+.bv-ver {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.95rem;
+  margin-top: 10px;
+}
+
+/* Elementos decorativos flotantes */
+.bv-deco {
+  position: absolute;
+  border-radius: 50%;
+  animation: bv-bounce 2s infinite;
+}
+.bv-d1 { top: 18%; left: 8%; width: 10px; height: 10px; background: rgba(255,255,255,0.3); }
+.bv-d2 { top: 30%; right: 10%; width: 14px; height: 14px; background: rgba(255,255,255,0.2); animation-delay: .5s; }
+.bv-d3 { bottom: 28%; left: 7%; width: 10px; height: 10px; background: rgba(255,255,255,0.25); animation-delay: 1s; }
+.bv-d4 { bottom: 45%; right: 12%; width: 6px; height: 6px; background: rgba(255,255,255,0.4); animation-delay: 1.5s; }
+
+@keyframes bv-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Mejoras para móviles */
+@media (max-width: 480px) {
+  .bv-card {
+    padding: 20px 8px;
+    max-width: 98vw;
+  }
+  .bv-title {
+    font-size: 1.5rem;
+  }
+  .bv-img {
+    width: 70px;
+    height: 70px;
+  }
+  .bv-btn {
+    font-size: 1rem;
+    padding: 12px 0;
+  }
+}
