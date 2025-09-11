@@ -1,0 +1,13 @@
+// src/data/reportes.js
+export const reportes = [
+  { id: 1, fecha: '2025-09-01', hora: '10:15', tipo: 'Verbal', estado: 'en revisión', lugar: 'Patio central', descripcion: 'Durante el recreo, Juan fue insultado por varios compañeros, lo que le hizo sentir incómodo y triste.', responsable: 'Juan Perez' },
+  { id: 2, fecha: '2025-08-28', hora: '08:40', tipo: 'Físico', estado: 'pendiente', lugar: 'Pasillo del segundo piso', descripcion: 'Ana fue empujada en el pasillo por otro estudiante, resultando en un pequeño golpe en el brazo.', responsable: 'Ana Torres' },
+  { id: 3, fecha: '2025-08-25', hora: '16:30', tipo: 'Cibernético', estado: 'resuelto', lugar: 'Redes sociales', descripcion: 'Luis recibió mensajes ofensivos a través de redes sociales por parte de un grupo de alumnos.', responsable: 'Luis Gómez' },
+  { id: 4, fecha: '2025-08-20', hora: '11:20', tipo: 'Verbal', estado: 'pendiente', lugar: 'Aula 3B', descripcion: 'Maria fue objeto de burlas verbales en clase por su acento, lo que la hizo sentirse excluida.', responsable: 'Maria Ruiz' },
+  { id: 5, fecha: '2025-08-18', hora: '13:05', tipo: 'Físico', estado: 'en revisión', lugar: 'Patio trasero', descripcion: 'Carlos fue golpeado en el patio por dos estudiantes mayores, quienes lo amenazaron para que no lo contara.', responsable: 'Carlos Díaz' },
+  { id: 6, fecha: '2025-08-15', hora: '19:00', tipo: 'Cibernético', estado: 'resuelto', lugar: 'Grupo de chat escolar', descripcion: 'Sofia fue víctima de comentarios ofensivos en un grupo de chat escolar, afectando su autoestima.', responsable: 'Sofia López' },
+  { id: 7, fecha: '2025-08-10', hora: '09:50', tipo: 'Verbal', estado: 'pendiente', lugar: 'Aula de ciencias', descripcion: 'Pedro fue insultado por sus compañeros durante una actividad grupal, lo que generó tensión en el equipo.', responsable: 'Pedro Jiménez' },
+  { id: 8, fecha: '2025-08-05', hora: '15:10', tipo: 'Físico', estado: 'en revisión', lugar: 'Gimnasio', descripcion: 'Lucía fue empujada y tirada al suelo en el gimnasio por otro estudiante, sin motivo aparente.', responsable: 'Lucía Fernández' },
+  { id: 9, fecha: '2025-08-02', hora: '21:30', tipo: 'Cibernético', estado: 'resuelto', lugar: 'Redes sociales', descripcion: 'Miguel recibió amenazas y mensajes intimidantes en redes sociales por parte de un grupo de alumnos.', responsable: 'Miguel Castro' },
+  { id: 10, fecha: '2025-07-30', hora: '12:00', tipo: 'Verbal', estado: 'pendiente', lugar: 'Aula de matemáticas', descripcion: 'Valentina fue objeto de burlas verbales por parte de sus compañeros durante la clase de matemáticas.', responsable: 'Valentina Ríos' },
+];

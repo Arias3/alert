@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800;600&display=swap');
+
+.lg-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #2563eb 0%, #1e40af 60%, #312e81 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.lg-header {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0 auto;
+}
+.lg-logo {
+  width: 150px;
+  height: auto;
+  margin: 0 auto 8px auto;
+  display: block;
+}
+.lg-menu {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.lg-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(31,38,135,0.18);
+  border: 1px solid #e0e7ff;
+  padding: 32px 20px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.lg-title {
+  color: #2563eb;
+  font-size: 2rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.lg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.lg-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.lg-field label {
+  color: #1e40af;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+}
+.lg-input {
+  width: 100%;
+  max-width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #e0e7ff;
+  font-size: 1rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  color: #2563eb;
+  background: #f1f5ff;
+  outline: none;
+  transition: border 0.2s;
+  box-sizing: border-box;
+}
+.lg-input:focus {
+  border: 1.5px solid #2563eb;
+}
+.lg-error {
+  color: #e11d48;
+  font-size: 0.95rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+}
+.lg-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+.lg-btn {
+  width: 100%;
+  background: #2563eb;
+  color: #fff;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  padding: 14px 0;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(31,38,135,0.10);
+  border: none;
+  transition: background 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+.lg-btn:hover {
+  background: #1e40af;
+  transform: scale(1.04);
+}
+.lg-btn:active {
+  transform: scale(0.98);
+}
+.lg-btn-alt {
+  background: #fff;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+.lg-btn-alt:hover {
+  background: #e0e7ff;
+}
+
+@media (max-width: 480px) {
+  .lg-header, .lg-card {
+    max-width: 98vw;
+    padding: 16px 6px;
+  }
+  .lg-title {
+    font-size: 1.3rem;
+  }
+  .lg-logo {
+    width: 100px;
+    height: auto;
+  }
+  .lg-btn {
+    font-size: 1rem;
+    padding: 12px 0;
+  }
+}

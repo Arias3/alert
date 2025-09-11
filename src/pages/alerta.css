@@ -1,0 +1,173 @@
+/* Botón de retorno y menú en la parte superior */
+.al-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.al-back {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #2563eb;
+  cursor: pointer;
+}
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800;600&display=swap');
+
+.al-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #2563eb 0%, #1e40af 60%, #312e81 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.al-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(31,38,135,0.18);
+  border: 1px solid #e0e7ff;
+  padding: 32px 20px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.al-menu {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.al-title {
+  color: #2563eb;
+  font-size: 2rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.al-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.al-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.al-row {
+  flex-direction: row;
+  gap: 16px;
+}
+.al-field label {
+  color: #1e40af;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+}
+.al-input {
+  width: 100%;
+  max-width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #e0e7ff;
+  font-size: 1rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  color: #2563eb;
+  background: #f1f5ff;
+  outline: none;
+  transition: border 0.2s;
+  box-sizing: border-box;
+}
+.al-input:focus {
+  border: 1.5px solid #2563eb;
+}
+.al-error {
+  color: #e11d48;
+  font-size: 0.95rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+}
+.al-btns {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center;
+}
+.al-btn {
+  background: #2563eb;
+  color: #fff;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  padding: 12px 24px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(31,38,135,0.10);
+  border: none;
+  transition: background 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+.al-btn:hover {
+  background: #1e40af;
+  transform: scale(1.04);
+}
+.al-btn-cancel {
+  background: #e11d48;
+  color: #fff;
+}
+.al-btn-cancel:hover {
+  background: #be123c;
+}
+
+.al-dialog-bg {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.al-dialog {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(31,38,135,0.10);
+  padding: 24px 18px;
+  min-width: 260px;
+  text-align: center;
+}
+.al-dialog-btns {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+  justify-content: center;
+}
+@media (max-width: 480px) {
+  .al-card {
+    max-width: 98vw;
+    padding: 16px 6px;
+  }
+  .al-title {
+    font-size: 1.3rem;
+  }
+  .al-btn {
+    font-size: 1rem;
+    padding: 10px 12px;
+  }
+}

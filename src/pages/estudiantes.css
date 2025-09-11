@@ -1,0 +1,68 @@
+/* Botón de retorno y menú en la parte superior */
+.lg-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.lg-back {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #2563eb;
+  cursor: pointer;
+}
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800;600&display=swap');
+
+.est-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 24px;
+}
+.est-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  padding: 14px 0;
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(31,38,135,0.10);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.est-alerta {
+  background: #e11d48;
+  color: #fff;
+}
+.est-alerta:hover {
+  background: #be123c;
+  transform: scale(1.04);
+}
+.est-reportes {
+  background: #2563eb;
+  color: #fff;
+}
+.est-reportes:hover {
+  background: #1e40af;
+  transform: scale(1.04);
+}
+.est-recursos {
+  background: #fbbf24;
+  color: #1e40af;
+}
+.est-recursos:hover {
+  background: #f59e0b;
+  color: #fff;
+  transform: scale(1.04);
+}
+@media (max-width: 480px) {
+  .est-btn {
+    font-size: 1rem;
+    padding: 12px 0;
+  }
+}

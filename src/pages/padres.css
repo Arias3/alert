@@ -1,0 +1,125 @@
+/* Botón de retorno y menú en la parte superior */
+.pd-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.pd-back {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #2563eb;
+  cursor: pointer;
+}
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800;600&display=swap');
+
+.pd-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #2563eb 0%, #1e40af 60%, #312e81 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.pd-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(31,38,135,0.18);
+  border: 1px solid #e0e7ff;
+  padding: 32px 20px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.pd-menu {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #2563eb;
+  cursor: pointer;
+}
+.pd-logo {
+  width: 150px;
+  height: auto;
+  margin: 0 auto 8px auto;
+  display: block;
+}
+.pd-title {
+  color: #2563eb;
+  font-size: 2rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.pd-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 24px;
+}
+.pd-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  padding: 14px 0;
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(31,38,135,0.10);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.pd-reportes {
+  background: #2563eb;
+  color: #fff;
+}
+.pd-reportes:hover {
+  background: #1e40af;
+  transform: scale(1.04);
+}
+.pd-lineas {
+  background: #22c55e;
+  color: #fff;
+}
+.pd-lineas:hover {
+  background: #16a34a;
+  transform: scale(1.04);
+}
+.pd-recursos {
+  background: #e11d48;
+  color: #fff;
+}
+.pd-recursos:hover {
+  background: #be123c;
+  transform: scale(1.04);
+}
+@media (max-width: 480px) {
+  .pd-card {
+    max-width: 98vw;
+    padding: 16px 6px;
+  }
+  .pd-title {
+    font-size: 1.3rem;
+  }
+  .pd-logo {
+    width: 100px;
+    height: auto;
+  }
+  .pd-btn {
+    font-size: 1rem;
+    padding: 12px 0;
+  }
+}

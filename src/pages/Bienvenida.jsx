@@ -13,14 +13,15 @@ export default function Bienvenida() {
     return (
         <div className="bv-bg">
             <div className="bv-card">
-                <h1 className="bv-title">Alerta Escolar</h1>
-                <div className="bv-logo">
-                    <img src={logo} alt="Logo Alerta Escolar" className="bv-img" />
-                </div>
-                <button onClick={handleContinue} className="bv-btn">
-                    Continuar
-                </button>
-                <p className="bv-ver">Versión 1.0</p>
+                        <div className="bv-logo">
+                            <img src={logo} alt="Logo Alerta Escolar" className="bv-img" />
+                        </div>
+                        <div className="bv-welcome">¡Bienvenido!</div>
+                        <div className="bv-sub">Detener el acoso, empieza con una alerta</div>
+                        <button onClick={handleContinue} className="bv-btn">
+                            Continuar
+                        </button>
+                        <p className="bv-ver">Versión 1.0</p>
             </div>
             <div className="bv-deco bv-d1"></div>
             <div className="bv-deco bv-d2"></div>
