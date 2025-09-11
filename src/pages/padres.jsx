@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+// import { useNavigate } from 'react-router-dom';
 import './padres.css';
 import logo from '../assets/logo.png';
 import { FiMenu, FiArrowLeft } from 'react-icons/fi';

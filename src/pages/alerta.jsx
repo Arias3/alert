@@ -151,6 +151,9 @@ function Alerta() {
           </div>
         </div>
       )}
+
     </div>
   );
 }
+
+export default Alerta;
